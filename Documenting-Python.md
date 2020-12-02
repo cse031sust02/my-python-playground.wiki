@@ -31,10 +31,6 @@ Here are some rules according to PEP 8:
 
 - Block Comments
     - Block comments generally apply to some (or all) code that follows them, and are indented to the same level as that code.
-    ```python
-
-
-    ```
 
 - Inline Comments
     - An inline comment is a comment on the same line as a statement. Inline comments should be separated by at least two spaces from the statement. They should start with a # and a single space.
