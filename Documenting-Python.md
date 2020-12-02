@@ -11,9 +11,9 @@ When we write code, we write it for two primary audiences: our users and the dev
 — [Jeff Atwood](https://blog.codinghorror.com/code-tells-you-how-comments-tell-you-why/)
 
 In general, comments are designed for the developers, to help them in understanding the code, it's purpose and it's design.
-- link to different types of comments in github based on [wiki](https://en.wikipedia.org/wiki/Comment_(computer_programming)#Uses)
+Here are some [example comments](https://en.wikipedia.org/wiki/Comment_(computer_programming)#Uses)
 
-Note that, We should write our codes in such way that we sohuld not need too many comments on our code. This is why Jeff Atwood mentioned ["The best kind of comments are the ones you don't need"](https://blog.codinghorror.com/when-good-comments-go-bad/)
+Note that, We should write our codes in such way that we should not need too many comments on our code. This is why Jeff Atwood mentioned ["The best kind of comments are the ones you don't need"](https://blog.codinghorror.com/when-good-comments-go-bad/)
 
 Documenting code is describing its use and functionality to the users of the code. While it may be helpful in the development process, the main intended audience is the users. Documentations usually explains how to use something, not what a single statement does.
 
